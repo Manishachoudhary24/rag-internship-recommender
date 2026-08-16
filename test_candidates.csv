@@ -1,0 +1,11 @@
+candidate_id,education,skills,experience,projects,other
+C01,B.Tech CSE,"Python, NumPy, Pandas, Scikit-learn, Machine Learning, SQL",0 years,Customer churn prediction and data analysis dashboard,AI and data science
+C02,B.Tech CSE,"Python, FastAPI, PostgreSQL, REST API, JWT, Git",0 years,Resume Parser REST API with JWT and PostgreSQL,Backend development
+C03,B.Tech CSE,"Python, Pandas, NumPy, Matplotlib, SQL, Statistics",0 years,Retail sales EDA and prediction model,Data Science
+C04,B.Tech CSE,"Python, Generative AI, LLM, Prompt Engineering, Hugging Face, FastAPI",0 years,RAG chatbot using embeddings and vector database,Generative AI
+C05,B.Tech CSE,"Python, OpenCV, Computer Vision, CNN, NumPy",0 years,Face recognition attendance system,Computer Vision
+C06,B.Tech CSE,"Java, Python, OOP, Data Structures, Git, SQL",0 years,Java DSA practice and management system,Software Engineering
+C07,B.Tech CSE,"Python, C++, IoT, Arduino, Sensors, Raspberry Pi, MQTT",0 years,Smart home IoT prototype,IoT
+C08,B.Tech CSE,"SQL, PostgreSQL, DBMS, Python, Query Optimization",0 years,Event management database using PostgreSQL,Database/SQL
+C09,B.Tech CSE,"Git, Linux, Docker, Python, CI/CD, AWS",0 years,Containerized Python API with CI pipeline,Cloud/DevOps
+C10,B.Tech CSE,"Python, NLP, Tokenization, Transformers, Hugging Face, Machine Learning",0 years,Text classification using transformer embeddings,NLP
